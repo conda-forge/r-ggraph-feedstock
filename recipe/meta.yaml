@@ -3,7 +3,7 @@
 
 package:
   name: r-ggraph
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a9414ba2f359f9263e5e49ccfe42b3fc4682958c17c826037beef3498f2f822c
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
